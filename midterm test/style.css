@@ -1,0 +1,93 @@
+     /* กําหนดฟอนต์และพื�นหลัง */
+     body {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     line-height: 1.6;
+     margin: 0;
+     padding: 0;
+     background-color: #f4f7f6; /* สพื�นหลังเทาอ่อน ี สบายตา */
+     color: #333;
+     }
+    
+     /* สวนหัวและเมนู ่ */
+     header {
+     background-color: #4A90E2; /* สฟ้าสะอาดตา ี */
+     color: white
+     padding: 20px;
+     text-align: center;
+     }
+    
+     nav {
+     margin-top: 10px;
+     }
+    
+     nav a {
+     color: white /* สพื�นหลังส ี ขาว ี สะอาดตา */
+     text-decoration: none;
+     margin: 0 15px;
+     font-weight: bold;
+     }
+    
+     nav a:hover {
+     text-decoration: underline;
+     }
+    
+     /* สวนเนื�อหา ่ */
+     .content {
+     max-width: 800px;
+     margin: 20px auto;
+     padding: 20px;
+     background: white
+     border-radius: 8px;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+     }
+    
+     .profile-img {
+     width: 180px; /* ปรับขนาดความกว ้างรูป */
+     height: auto; /* ให ้ความสูงปรับตามอัตโนมัติ */
+     float: left; /* สงให ้รูปลอยไปทางซ ั� าย้ */
+     margin-right: 20px; /* เพิ�มชองว่างด ้านขวารูป ่ ไม่ให ้ข ้อความติดรูปเกินไป */
+     margin-bottom: 10px;/* เพิ�มชองว่างด ้านล่างรูป ่ */
+     border-radius: 10px;/* ทําขอบมน (หรือใช 50% ้ ถ ้าอยากให ้เป็ นวงกลม) */
+    
+     border: 3px solid #4A90E2;
+     }
+    
+     /* เพิ�มเติม: ป้องกันไม่ให ้เนื�อหาสวนล่างไหลขึ�นมาปน ่ */
+     .content::after {
+     content: "";
+     display: table;
+     clear: both;
+     }
+    
+     /* จัดการกล่องรวมรูปภาพ */
+     .hobby-gallery {
+     display: flex; /* สงให ้เรียงต่อกันในแนวนอน ั� */
+     flex-wrap: wrap; /* ถ ้ารูปเยอะเกินหน้าจอ ให ้ขึ�นบรรทัดใหม่เอง */
+     gap: 20px; /* ระยะห่างระหว่างรูป */
+     justify-content: center; /* จัดรูปให ้อยู่ตรงกลางหน้าจอ */
+     margin-bottom: 20px;
+     }
+    
+     /* จัดการแต่ละรูปและคําบรรยาย */
+     .hobby-item {
+     width: 200px; /* กําหนดความกว ้างของแต่ละรูป */
+     text-align: center; /* จัดข ้อความใต ้รูปให ้อยู่ตรงกลาง */
+     }
+    
+     .hobby-item img {
+     width: 100%; /* ให ้รูปกว ้างเต็มขนาด 200px ของกล่องแม่ */
+     height: 150px; /* กําหนดความสูงให ้เท่ากันทุกรูป */
+     object-fit: cover; /* ตัดขอบรูปสวนเกินออกเพื�อให ้รูปไม่เบี�ยว ่ */
+     border-radius: 8px; /* ทําขอบมน */
+     border: 2px solid #ddd;
+     }
+    
+     /* สวนท้าย  */
+     footer {
+     text-align: center;
+     padding: 10px;
+     font-size: 0.8em;
+     color: #f38b8b;
+     background-color: #834545;
+     margin-top: 30px;
+     }
